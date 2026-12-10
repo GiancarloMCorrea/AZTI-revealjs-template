@@ -28,13 +28,12 @@ include-in-header:
       <link rel = "shortcut icon" href = "azti.svg" />
 title-slide-attributes:
     data-background-color: "#000000"
+bibliography: references.bib
 ---
 
 ## My first title
 
 ### This is a subtitle
-
-<br>
 
 `some code` and some text. 
 
@@ -64,14 +63,27 @@ ggplot(mtcars, aes(wt, mpg)) + geom_point()
 
 # This is a new section
 
+## Include a table
+
+<br>
+
+This is my table
+
+| Group   |  n | Mean |
+|:--------|---:|-----:|
+| Control | 42 |  3.1 |
+| Treated | 39 |  4.7 |
+
+: Table caption {tbl-colwidths="[50,25,25]"}
+
 ## This is a slide with two columns
 
 ::: columns
 ::: {.column width="50%"}
-<br> My items:
+<br> My items [@farleyMaturityOgivesSouth2014]:
 
 - Item 1
-- Item 2
+- [**This text is bold and underlined**]{.underline}
 - Item 3
 - Item 4
 :::
@@ -89,7 +101,9 @@ ggplot(mtcars, aes(wt, mpg)) + geom_point()
 
 ## New slide
 
-With only text
+With [some important]{.text-important} text
+
+<br>
 
 ::: {.callout-note icon="false"}
 ## Management strategy evaluation
@@ -110,3 +124,5 @@ Process used in fisheries management to simulate and assess the performance of d
 [Contact:]{style="font-size:40px"} <br> [myname\@azti.es](mailto:myname@azti.es){style="font-size:40px"}
 
 </center>
+
+## References

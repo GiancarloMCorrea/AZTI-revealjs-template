@@ -101,8 +101,27 @@
     code span.va { color: #f5ab35; } /* Variable */
     code span.vs { color: #abe338; } /* VerbatimString */
     code span.wa { color: #d4d0ab; font-style: italic; } /* Warning */
-  </style>
-  <link rel="stylesheet" href="AZTI-template_files/libs/revealjs/dist/theme/quarto-1a9999cbe17f9a8fff81fce326d6e1a7.css">
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="AZTI-template_files/libs/revealjs/dist/theme/quarto-8d5496ef71404f127fa005124515888a.css">
   <link href="AZTI-template_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="AZTI-template_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="AZTI-template_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -219,7 +238,6 @@
 <section id="my-first-title" class="slide level2">
 <h2>My first title</h2>
 <h3 id="this-is-a-subtitle">This is a subtitle</h3>
-<p><br></p>
 <p><code>some code</code> and some text.</p>
 <p><br></p>
 <p>This is <a href="https://www.azti.es/">AZTI website</a>.</p>
@@ -251,14 +269,46 @@
 <h1>This is a new section</h1>
 
 </section>
+<section id="include-a-table" class="slide level2">
+<h2>Include a table</h2>
+<p><br></p>
+<p>This is my table</p>
+<table class="caption-top">
+<caption>Table caption</caption>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Group</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">Mean</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Control</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">3.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Treated</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">4.7</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="this-is-a-slide-with-two-columns" class="slide level2">
 <h2>This is a slide with two columns</h2>
 <div class="columns">
 <div class="column" style="width:50%;">
-<p><br> My items:</p>
+<p><br> My items <span class="citation" data-cites="farleyMaturityOgivesSouth2014">(<a href="#/references" role="doc-biblioref" onclick="">Farley et al. 2014</a>)</span>:</p>
 <ul>
 <li>Item 1</li>
-<li>Item 2</li>
+<li><u><strong>This text is bold and underlined</strong></u></li>
 <li>Item 3</li>
 <li>Item 4</li>
 </ul>
@@ -276,7 +326,8 @@
 <img data-src="images/example_2.jpg" class="quarto-figure quarto-figure-center r-stretch" style="width:75.0%"></section>
 <section id="new-slide" class="slide level2">
 <h2>New slide</h2>
-<p>With only text</p>
+<p>With <span class="text-important">some important</span> text</p>
+<p><br></p>
 <div class="callout callout-note no-icon callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -296,7 +347,15 @@
 <p><br></p>
 <p><span style="font-size:40px">Contact:</span> <br> <a href="mailto:myname@azti.es" style="font-size:40px">myname@azti.es</a></p>
 </center>
+</section>
+<section id="references" class="slide level2 smaller scrollable">
+<h2>References</h2>
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-farleyMaturityOgivesSouth2014" class="csl-entry" role="listitem">
+Farley, Jessica H., Simon D. Hoyle, J. Paige Eveson, Ashley J. Williams, Campbell R. Davies, and Simon J. Nicol. 2014. <span>“Maturity <span>Ogives</span> for <span>South Pacific Albacore Tuna</span> (<span>Thunnus</span> Alalunga) <span>That Account</span> for <span>Spatial</span> and <span>Seasonal Variation</span> in the <span>Distributions</span> of <span>Mature</span> and <span>Immature Fish</span>.”</span> <em>PLoS ONE</em> 9 (1): e83017. <a href="https://doi.org/10.1371/journal.pone.0083017">https://doi.org/10.1371/journal.pone.0083017</a>.
+</div>
+</div>
 </section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
