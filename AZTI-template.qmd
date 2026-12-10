@@ -1,16 +1,33 @@
 ---
-title: "This is my presentation title This is my presentation title"
-author: Author 1, Author 2, Author 3
+title: "This is my presentation title"
+author:
+  - name: Ane Etxeberria
+    affiliations:
+      - ref: uni
+  - name: John Smith
+    affiliations:
+      - ref: uni
+      - ref: lab
+affiliations:
+  - id: uni
+    name: University of Somewhere
+    department: Department of Physics
+    city: Donostia
+    country: Spain
+  - id: lab
+    name: Example Research Institute
+    city: London
+    country: UK
 embed-resources: false
 highlight-style: "a11y-dark"
 format: azti-revealjs
+revealjs-plugins:
+  - pointer
 include-in-header:
   - text: |
       <link rel = "shortcut icon" href = "azti.svg" />
 title-slide-attributes:
-    data-background-image: "images/main_image2.jpg"
-    data-background-size: cover
-    data-background-opacity: "0.3"
+    data-background-color: "#000000"
 ---
 
 ## My first title
@@ -19,7 +36,10 @@ title-slide-attributes:
 
 <br>
 
-`some code` and some text.  
+`some code` and some text. 
+
+<br>
+
 This is [AZTI website](https://www.azti.es/).
 
 ```{r}
@@ -71,9 +91,15 @@ ggplot(mtcars, aes(wt, mpg)) + geom_point()
 
 With only text
 
+::: {.callout-note icon="false"}
+## Management strategy evaluation
+
+Process used in fisheries management to simulate and assess the performance of different management strategies under varying conditions and uncertainties.
+:::
+
 ## Thank you {background-color="black"}
 
-<br> <br>
+<br> <br> <br>
 
 <center>
 

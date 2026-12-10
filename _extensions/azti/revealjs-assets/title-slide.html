@@ -1,21 +1,26 @@
-
-<section id="$idprefix$title-slide"$for(title-slide-attributes/pairs)$ $it.key$="$it.value$"$endfor$>
-
-<div class="wrap">
-
-<img class="title-logo" src="_extensions/azti/__AZTI_Pastilla_WebBlanco.png" />
-
-  <span class="title">$title$</span>
+<section id="$idprefix$title-slide" class="quarto-title-block"$if(title-logo)$ data-background-image="$title-logo$" data-background-size="200px" data-background-position="top 30px left 30px"$endif$$for(title-slide-attributes/pairs)$ $it.key$="$it.value$"$endfor$>
+  <h1 class="title">$title$</h1>
 $if(subtitle)$
-  <p><span class="subtitle">$subtitle$</span></p>
+  <p class="subtitle">$subtitle$</p>
 $endif$
-$for(author)$
-  <p><span class="author">$author$</span></p>
-$endfor$
-$for(institute)$
-  <p><span class="institute">$institute$</span></p>
-$endfor$
 
-</div>
+$if(by-author)$
+  <p class="title-authors">
+$for(by-author)$
+    <span class="title-author">$it.name.literal$$if(it.affiliations)$<sup>$for(it.affiliations)$${it.number}$sep$,$endfor$</sup>$endif$</span>$sep$,
+$endfor$
+  </p>
+$endif$
 
+$if(by-affiliation)$
+  <div class="title-affiliations">
+$for(by-affiliation)$
+    <p><sup>$it.number$</sup>$if(it.department)$$it.department$, $endif$$it.name$$if(it.city)$, $it.city$$endif$$if(it.country)$, $it.country$$endif$</p>
+$endfor$
+  </div>
+$endif$
+
+$if(date)$
+  <p class="date">$date$</p>
+$endif$
 </section>
