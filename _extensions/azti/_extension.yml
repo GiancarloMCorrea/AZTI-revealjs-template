@@ -12,8 +12,16 @@ contributes:
       slide-number: "c"
       self-contained: false
       theme: azti.scss
+      highlight-style: "a11y-dark"
       logo: __AZTI_A_principal.png
       title-logo: AZTI_amarillo_blanco.png
+      format-resources:
+        - azti.svg
+      include-in-header:
+        - text: |
+            <link rel = "shortcut icon" href = "azti.svg" />
+      revealjs-plugins:
+        - pointer
       pointer:
         pointerSize: 16
         color: '#0c23f5'

@@ -19,15 +19,7 @@ affiliations:
     city: London
     country: UK
 embed-resources: false
-highlight-style: "a11y-dark"
 format: azti-revealjs
-revealjs-plugins:
-  - pointer
-include-in-header:
-  - text: |
-      <link rel = "shortcut icon" href = "azti.svg" />
-title-slide-attributes:
-    data-background-color: "#000000"
 bibliography: references.bib
 ---
 
