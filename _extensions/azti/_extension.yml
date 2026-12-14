@@ -9,7 +9,7 @@ contributes:
       background-transition: fade
       template-partials:
         - revealjs-assets/title-slide.html
-      slide-number: "c/t"
+      slide-number: "c"
       self-contained: false
       theme: azti.scss
       logo: __AZTI_A_principal.png

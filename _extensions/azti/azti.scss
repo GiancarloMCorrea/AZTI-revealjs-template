@@ -1,7 +1,10 @@
 /*-- scss:defaults --*/
 
 // Typography and theme colors
-@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&display=swap');
+// @import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap');
+$font-family-sans-serif: "Source Sans 3", sans-serif;
+$presentation-heading-font: "Source Sans 3", sans-serif;
 
 $presentation-font-size-root: 34px;
 $code-bg: #000000;
@@ -13,13 +16,13 @@ $callout-color-note: #FCDA01;
 
 // General typography
 .reveal {
-  font-family: "Google Sans Flex", Arial, sans-serif;
+  font-family: "Source Sans 3", Arial, sans-serif;
 }
 
 .reveal h1,
 .reveal h2,
 .reveal h3 {
-  font-family: "Google Sans Flex", Arial, sans-serif;
+  font-family: "Source Sans 3", Arial, sans-serif;
   text-align: left;
 }
 
@@ -164,8 +167,8 @@ h1.title::after {
   bottom: 2% !important;
   right: 2% !important;
   top: unset !important;
-  font-size: 15pt;
-  font-family: "Google Sans Flex", Arial, sans-serif;
+  font-size: 18pt;
+  font-family: "Source Sans 3", Arial, sans-serif;
   color: #000000 !important;
 }
 
