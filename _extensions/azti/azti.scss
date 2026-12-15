@@ -56,7 +56,7 @@ $callout-color-note: #FCDA01;
 
 /* H2 without H3: space below yellow underline */
 .reveal h2:not(:has(+ h3)) {
-  margin-bottom: 35px;
+  margin-bottom: 20px;
 }
 
 /* H2 followed by H3: smaller spacing */
@@ -66,7 +66,7 @@ $callout-color-note: #FCDA01;
 
 /* H3: space below subtitle */
 .reveal h3 {
-  margin-bottom: 35px;
+  margin-bottom: 20px;
 }
 
 .reveal h1::after,

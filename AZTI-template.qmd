@@ -31,7 +31,7 @@ bibliography: references.bib
 
 <br>
 
-This is [AZTI website](https://www.azti.es/).
+This is [AZTI website](https://www.azti.es/). {{< fa square-check >}}
 
 ```{r}
 #| echo: true
@@ -89,7 +89,7 @@ This is my table
 
 ## This is a slide with image
 
-![](images/example_2.jpg){fig-align="center" width="75%"}
+![](images/example_2.jpg){fig-align="center" width="25%"}
 
 ## New slide
 
